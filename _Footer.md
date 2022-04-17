@@ -1,2 +1,1 @@
-### Support
-[Discord](https://discord.conceptcollective.net)
+<p align='center'><a href='https://discord.conceptcollective.net'>Discord</a></p>
