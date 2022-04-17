@@ -25,6 +25,6 @@ end
 ```lua
 -- Lua Client Side
 function sendChatMessage(color, icon, subtitle, timestamp, msg)
-	TriggerEvent('chat:addMessage', -1 , { templateId =  'ccChat', multiline =  false, args = { color, icon, subtitle, timestamp, msg } })
+	TriggerEvent('chat:addMessage', { templateId =  'ccChat', multiline =  false, args = { color, icon, subtitle, timestamp, msg } })
 end
 ```
