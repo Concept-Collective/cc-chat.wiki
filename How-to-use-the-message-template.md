@@ -1,6 +1,7 @@
 
-# Usage
+# Introduction
 How to send messages with the custom theme 
+
 # Syntax
 ```lua
 TriggerClientEvent('chat:addMessage', -1 , { templateId =  'ccChat', multiline =  false, args = { color, icon, subtitle, timestamp, msg } })
