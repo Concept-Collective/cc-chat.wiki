@@ -34,3 +34,5 @@ Citizen.CreateThread(function()
 	})
 end)
 ```
+
+## [More Information](https://docs.fivem.net/docs/resources/chat/events/chat-addSuggestion/)
